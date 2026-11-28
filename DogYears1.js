@@ -5,9 +5,9 @@ let earlyYears = 2;
 earlyYears *= 10.5;
 console.log(earlyYears);
 //Subtract 2 from myAge to get the years after the first two
-let laterYears = myAge - 2;ls
+let laterYears = myAge - 2;
 console.log(laterYears);
-//multyplying laterYears by 4 to convert to dog age 
+//multiplying laterYears by 4 to convert to dog age 
 laterYears *=4;
 console.log(laterYears);
 //now addition of earlyYears and laterYears to calculate total and final results
